@@ -20,5 +20,5 @@ Serve una nuova tabella che potrebbe essere denominata *cassa* con i seguenti ca
 * descrizione (VARCHAR 255)
 * idordine (INT unsigned) -> FK tabella ordini
 
-Il campo *idordine* potrà essere **valorizzato a 0** nel caso in cui sia un movimento inserito manualmente dal Contabile (Saldo iniziale, Prestiti ad altri utenti, Altre spese non da ordini, ecc.).
+Il campo *idordine* potrà essere **valorizzato a 0** nel caso in cui si tratti di un movimento inserito manualmente dal Contabile (Saldo iniziale, Prestiti ad altri utenti, Altre spese non da ordini, ecc.).
 
