@@ -1,2 +1,1 @@
-iGruppi - Gestionale Open Source per i Gruppi di Acquisto Solidale
-http://www.igruppi.com
+**[iGruppi](http://www.igruppi.com)** - Gestionale Open Source per i Gruppi di Acquisto Solidale
