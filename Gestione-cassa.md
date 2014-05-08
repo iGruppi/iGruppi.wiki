@@ -4,7 +4,9 @@ La gestione della Cassa sarà accessibile esclusivamente agli utenti abilitati c
 Le operazioni che il Contabile potrà gestire sono:
 * Movimenti (entrate/uscite) sul conto dell'utente
 * Correzione dei movimenti precedentemente inseriti
+
 Per ora non prevediamo la cancellazione di un movimento (troppo pericoloso).
+
 
 Altre operazioni dovranno essere gestite automaticamente allo scatenarsi di un evento:
 * Archiviazione ordine: il sistema distribuisce gli importi (negativi) relativi all'ordine effettuato da ogni singolo utente
