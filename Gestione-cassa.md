@@ -1,4 +1,4 @@
-# Nozioni generali
+### Nozioni generali
 La gestione della Cassa sarà accessibile esclusivamente agli utenti abilitati come **Contabile** (vedi [Ruoli](http://www.igruppi.com/manuali-gasista-gas/documentazione-generale/#ruoli-gruppo) di iGruppi).
 
 Le operazioni che il Contabile potrà gestire sono:
@@ -9,11 +9,10 @@ Per ora non prevediamo la cancellazione di un movimento (troppo pericoloso).
 Altre operazioni dovranno essere gestite automaticamente allo scatenarsi di un evento:
 * Archiviazione ordine: il sistema distribuisce gli importi (negativi) relativi all'ordine effettuato da ogni singolo utente
 
-# Database
+### Database
 Serve una nuova tabella che potrebbe essere denominata *cassa* con i seguenti campi:
 * idoperazione (INT unsigned)
 * iduser (INT unsigned) -> FK tabella user
 * importo (DECIMAL 10,2 signed)
 * data (DATETIME)
-
 
