@@ -1,1 +1,0 @@
-Visita la pagina [Gestione cassa](http://wiki.igruppi.com/index.php?title=Gestione_cassa) su iGruppiWiki per maggiori informazioni.
