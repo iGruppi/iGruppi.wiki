@@ -1,5 +1,5 @@
 Il Wiki di iGruppi si trova qui:
-http://wiki.igruppi.com
+http://wiki.igruppi.com (disused?)
 
 Linee guida per lo sviluppo:
 
