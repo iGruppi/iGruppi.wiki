@@ -1,8 +1,34 @@
-Il Wiki di iGruppi si trova qui:
-http://wiki.igruppi.com (disused?)
+## Il progetto iGruppi
 
-Linee guida per lo sviluppo:
+L'obiettivo di iGruppi è quello di realizzare un'applicativo web aperto (**Free Software**) per la gestione dei **Gruppi di Acquisto Solidale (GAS)**.
 
-* [Gestione cassa](http://wiki.igruppi.com/index.php?title=Gestione_cassa)
-* [Anagrafica prodotti](http://wiki.igruppi.com/index.php?title=Anagrafica_prodotti)
-* [Dashboard utenti](https://github.com/Jazzo/iGruppi/wiki/Dashboard-utenti)
+I punti fondamentali su cui si basa sono:
+* Condivisione
+* Flessibilità
+* Autonomia di gestione dei gruppi
+
+
+#### Condivisione
+E' la caratteristica primaria di iGruppi. Un qualsiasi lavoro svolto da un gruppo, tramite le diverse figure ([[Ruoli]]) che lo compongono, può essere condiviso e utilizzabile anche da altri. Il raggiungimento di tale obiettivo è alla base dell'economia solidale.
+
+#### Flessibilità
+Garantire la massima flessibilità in termini di sviluppo.
+
+#### Autonomia di gestione dei gruppi
+Fermo restando il concetto di Condivisione di cui sopra iGruppi garantirà la massima autonomia ai gruppi di acquisto nella gestione dei produttori, dei prodotti, dei listini e degli ordini.
+
+
+
+
+## Branches di sviluppo
+
+Attualmente esistono 2 branches di sviluppo di iGruppi:
+
+* [versione 1.4](https://github.com/Jazzo/iGruppi/tree/branch-1.4)
+* [versione 2.0](https://github.com/Jazzo/iGruppi/tree/branch-2.0)
+
+La differenza sostanziale tra i due rami di sviluppo sta nella possibilità di interagire tra i diversi gruppi. Nonostante entrambe le versioni siano multigruppo, la versione 1.x non consente interazione tra un gruppo e l'altro. Ogni gruppo infatti deve definire i propri produttori, prodotti, ordini, ecc. Nella versione 2.x invece si sta lavorando ad una revisione dei **processi di rete dei Gruppi di Acquisto Solidale** (condivisione produttori, listini e ordini).
+
+**Tutta la documentazione su questo wiki è riferita al branch-2.0**
+
+
