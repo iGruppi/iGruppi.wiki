@@ -1,0 +1,1 @@
+**Tutta la documentazione su questo wiki è riferita al [branch-2.0](https://github.com/Jazzo/iGruppi/tree/branch-2.0)**
