@@ -1,4 +1,4 @@
-Ogni utente iscritto a iGruppi può essere attivato per uno o più dei seguenti ruoli:
+Ogni utente iscritto a iGruppi può essere abilitato per uno o più dei seguenti ruoli:
 
 * Amministratore di gruppo
 * Gestore Produttore
