@@ -1,3 +1,0 @@
-* [[Commenti]]
-* [[Idee]]
-* [[Proposte]]
