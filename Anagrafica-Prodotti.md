@@ -1,4 +1,4 @@
-L'Anagrafica Prodotti è l'elenco dei prodotti di ogni Produttore presente in iGruppi. Tale elenco è univoco per l'intero sistema installato, vale a dire che non è possibile avere più di una anagrafica prodotti per ogni produttore. La **flessibilità** sulla gestione di tale anagrafica per i GAS avviene tramite il [[Listino]].
+L'Anagrafica Prodotti è l'elenco dei prodotti di ogni Produttore presente in iGruppi. Tale elenco è univoco per l'intero sistema installato, vale a dire che non è possibile avere più di una anagrafica prodotti per ogni produttore. La **flessibilità** sulla gestione di tale anagrafica per i GAS avviene tramite i [[Listini]].
 
 I gruppi infatti possono gestire in totale autonomia i prodotti dei listini creati e aggiungere un nuovo prodotto ad un listino esistente. Una volta aggiunto un prodotto ad un listino questo può essere acquisito dagli altri gruppi nei propri listini.
 
