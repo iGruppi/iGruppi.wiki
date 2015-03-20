@@ -1,4 +1,4 @@
-L'obiettivo di iGruppi è quello di realizzare un'applicativo web aperto (**Free Software**) per la gestione dei **Gruppi di Acquisto Solidale (GAS)**.
+L'obiettivo del **progetto iGruppi** è quello di realizzare un'applicativo web aperto (**Free Software**) per la gestione dei **Gruppi di Acquisto Solidale (GAS)**.
 
 I punti fondamentali su cui si basa sono:
 * Condivisione
