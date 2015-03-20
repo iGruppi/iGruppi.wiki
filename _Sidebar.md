@@ -1,3 +1,3 @@
-[[Commenti]]
-[[Idee]]
-[[Proposte]]
+* [[Commenti]]
+* [[Idee]]
+* [[Proposte]]
