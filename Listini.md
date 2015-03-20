@@ -1,4 +1,4 @@
-Il Referente Produttore (vedi [[Ruoli]]) può generare un nuovo Listino **solo per i Produttori di cui è referente**. Tale Listino viene generato partendo dai prodotti attivi (flag _attivo_=S della tabella _prodotti_) dell'[[Anagrafica Prodotti]].
+Il Referente Produttore (vedi [[Ruoli]]) può generare un nuovo Listino **solo per i Produttori di cui è referente**. Tale Listino viene generato partendo dai prodotti attivi (flag _attivo_=S della tabella _prodotti_) della [[Anagrafica Prodotti]].
 
 Per ogni Listino è possibile gestire i seguenti parametri:
 * Descrizione
