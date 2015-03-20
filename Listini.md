@@ -65,7 +65,7 @@ Un Referente può aggiungere 1 nuovo prodotto solo per un determinato listino da
 
 **2)** inserisce 1 record nella tabella _listino_prodotti_ con chiave _idprodotto_ ottenuto dalla query al punto precedente
 
-In questo modo il nuovo prodotto creato sarà presente solo nel listino a cui esso è stato aggiunto. Il prodotto potrà poi essere acquisito dai vari gruppi secondo la procedura descritta in [[Anagrafica prodotti]].
+In questo modo il nuovo prodotto creato sarà presente solo nel listino a cui esso è stato aggiunto. Il prodotto potrà poi essere acquisito dai vari gruppi secondo la procedura descritta in [[Anagrafica-Prodotti#acquisizione-prodotto-e-passaggio-in-produzione]].
 
 #### Cancellazione di un prodotto
 Quando un referente cancella un prodotto dal suo listino elimina solo il record presente nella tabella _listino_prodotti_ a meno che non si tratti di un prodotto con flag _production = N_. La cancellazione in questo senso dovrebbe essere vista solo in caso di errori perché per eventuali prodotti "non disponibili" esiste il flag _attivo_.
