@@ -1,0 +1,1 @@
+Pagina dedicata a qualsiasi tipo di commento.
