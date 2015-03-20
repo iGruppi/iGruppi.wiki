@@ -44,15 +44,15 @@ I campi modificabili per ogni prodotto sono:
 Partendo dall'Anagrafica prodotti esistente di un produttore (tabella _prodotti_) ogni GAS può creare il proprio listino.
 Il processo di creazione di un nuovo listino si compone delle seguenti operazioni:
 
-1) inserisce 1 record nella tabella _listini_ (questa operazione genera una chiave primaria idlistino, valore autoincrement)
+**1)** inserisce 1 record nella tabella _listini_ (questa operazione genera una chiave primaria idlistino, valore autoincrement)
 
-2) inserisce 1 record nella tabella _listini_groups_ dove:
+**2)** inserisce 1 record nella tabella _listini_groups_ dove:
 * idlistino = FK (Foreign Key) idlistino della tabella listini)
 * idgroup_master = FK idgroup del GAS che crea il listino
 * idgroup_slave = idgroup_master, quindi stessa FK inserita in idgroup_master
 * idproduttore = FK idproduttore della tabella produttori
 
-3)inserisce N records, uno per ogni prodotto esistente in [[Anagrafica Prodotti]] su _prodotti_listini_ (con chiave idlistino ottenuto dall'inserimento precedente).
+**3)** inserisce N records, uno per ogni prodotto esistente in [[Anagrafica Prodotti]] su _prodotti_listini_ (con chiave idlistino ottenuto dall'inserimento precedente).
 N.B.: per questo ultimo punto, dalla tabella _prodotti_ il sistema preleva solo i prodotti con _production_ = _S_, vedi [[Anagrafica Prodotti]] per maggiori dettagli.
 
 #### Modifica campi di un prodotto
@@ -61,9 +61,9 @@ I campi che realmente un referente modifica sono quelli della tabella _prodotti_
 #### Inserimento nuovo prodotto
 Un Referente può aggiungere 1 nuovo prodotto solo per un determinato listino da lui precedentemente creato. Dopo aver selezionato il listino a cui aggiungere il prodotto vengono eseguite le seguenti operazioni:
 
-1) inserisce 1 record nella tabella _prodotti_ con flag _production_ = _N_ e _iduser_creator_ = _iduser_ di colui che sta effettuando l'operazione
+**1)** inserisce 1 record nella tabella _prodotti_ con flag _production_ = _N_ e _iduser_creator_ = _iduser_ di colui che sta effettuando l'operazione
 
-2) inserisce 1 record nella tabella _listino_prodotti_ con chiave _idprodotto_ ottenuto dalla query al punto precedente
+**2)** inserisce 1 record nella tabella _listino_prodotti_ con chiave _idprodotto_ ottenuto dalla query al punto precedente
 
 In questo modo il nuovo prodotto creato sarà presente solo nel listino a cui esso è stato aggiunto. Il prodotto potrà poi essere acquisito dai vari gruppi secondo la procedura descritta in [[Anagrafica prodotti]].
 
