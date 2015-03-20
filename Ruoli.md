@@ -24,7 +24,7 @@ In ogni GAS ci possono essere più Referenti per lo stesso Produttore.
 Le relazioni tra produttore, gruppo e utenti per identificare un Referente sono gestite tramite la tabella _referenti_ e il campo di riferimento (PK della tabella _users_) è _iduser_ref_. La classe "Model_Produttori_Referente" verifica se l'utente che sta eseguendo le operazioni è un referente o meno di un determinato gruppo e ne gestisce i vari permessi.
 
 #### Incaricato Ordine
-Si occupa della gestione di un Ordine internamente al proprio GAS. Quando un Referente Produttore apre un nuovo ordine ne diventa automaticamente anche Incaricato Ordine. L'Amministratore di gruppo può cambiare l'Incaricato Ordine in qualsiasi momento.
+Si occupa della **gestione di un Ordine** internamente al proprio GAS. Quando un Referente Produttore apre un nuovo ordine ne diventa automaticamente anche Incaricato Ordine. L'Amministratore di gruppo può cambiare l'Incaricato Ordine in qualsiasi momento.
 Nel database è identificato dal campo _iduser_ref_ della tabella _ordini_groups_.
 Le verifiche e i relativi permessi sono gestiti nella classe _Model_Ordini_Ordine_ (pattern Abstract Factory).
 
@@ -34,6 +34,6 @@ Nel database è identificato dal campo _iduser_ref_ della tabella _ordini_.
 Le verifiche e i relativi permessi sono gestiti nella classe _Model_Ordini_Ordine_ (pattern Abstract Factory).
 
 #### Tesoriere
-I Testorieri dei vari Gruppi (uno o più) sono le persone che svolgono operazioni relative alla Cassa.
+I Tesorieri dei vari Gruppi (uno o più) sono le persone che svolgono **operazioni relative alla Cassa**.
 La gestione a livello di database è identica a quella degli Amministratori di gruppo e il campo della tabella _users_group_ è _contabile_. Le funzionalità personalizzate per i Tesorieri sono gestite direttamente nel codice. La classe specifica per la gestione di tale ruolo è _Model_AclUser_.
 
