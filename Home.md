@@ -28,6 +28,11 @@ Attualmente esistono 2 branches di sviluppo di iGruppi:
 La differenza sostanziale tra i due rami di sviluppo sta nella possibilità di interagire tra i diversi gruppi. Nonostante entrambe le versioni siano multigruppo, la versione 1.x non consente interazione tra un gruppo e l'altro. Ogni gruppo infatti deve definire i propri produttori, prodotti, ordini, ecc. Nella versione 2.x invece si sta lavorando ad una revisione dei **processi di rete dei Gruppi di Acquisto Solidale** (condivisione produttori, listini e ordini).
 
 
+## Indice
+
+[Dashboard-utenti](https://github.com/iGruppi/iGruppi/wiki/Dashboard-utenti)
+
+
 ## Punti di forza
 
 Diminuzione del carico di lavoro per l'amministratore del gruppo
