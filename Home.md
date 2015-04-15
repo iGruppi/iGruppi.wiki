@@ -36,6 +36,8 @@ La differenza sostanziale tra i due rami di sviluppo sta nella possibilità di i
 
 [Gestione Cassa](https://github.com/iGruppi/iGruppi/wiki/Gestione-Cassa)
 
+[Listini](https://github.com/iGruppi/iGruppi/wiki/Listini)
+
 
 ## Punti di forza
 
