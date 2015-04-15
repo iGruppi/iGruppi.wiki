@@ -40,6 +40,8 @@ La differenza sostanziale tra i due rami di sviluppo sta nella possibilità di i
 
 [Ordini](https://github.com/iGruppi/iGruppi/wiki/Ordini)
 
+[Ruoli](https://github.com/iGruppi/iGruppi/wiki/Ruoli)
+
 
 ## Punti di forza
 
