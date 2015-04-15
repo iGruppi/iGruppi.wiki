@@ -32,6 +32,8 @@ La differenza sostanziale tra i due rami di sviluppo sta nella possibilità di i
 
 [Dashboard-utenti](https://github.com/iGruppi/iGruppi/wiki/Dashboard-utenti)
 
+[Anagrafica Prodotti](https://github.com/iGruppi/iGruppi/wiki/Anagrafica-Prodotti)
+
 
 ## Punti di forza
 
