@@ -34,6 +34,8 @@ La differenza sostanziale tra i due rami di sviluppo sta nella possibilità di i
 
 [Anagrafica Prodotti](https://github.com/iGruppi/iGruppi/wiki/Anagrafica-Prodotti)
 
+[Gestione Cassa](https://github.com/iGruppi/iGruppi/wiki/Gestione-Cassa)
+
 
 ## Punti di forza
 
