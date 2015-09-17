@@ -1,1 +1,1 @@
-**Tutta la documentazione su questo wiki è riferita alla **versione 2.0** e successive.
+Tutta la documentazione su questo wiki è riferita alla **versione 2.0** e successive.
