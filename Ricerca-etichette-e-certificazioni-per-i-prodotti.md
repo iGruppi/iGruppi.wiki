@@ -51,3 +51,4 @@ integratori alimentari. Sono altresì esclusi dall’obbligo di etichetta nutriz
 Collegamenti:
 
 http://www.ilfattoalimentare.it
+http://www.an.camcom.gov.it/sites/default/files/GuidaEtichette%20Ecologiche.pdf
