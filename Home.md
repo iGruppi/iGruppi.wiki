@@ -51,3 +51,10 @@ La differenza sostanziale tra i due rami di sviluppo sta nella possibilità di i
 [Ricerca etichette e certificazioni per i prodotti](https://github.com/iGruppi/iGruppi/wiki/Ricerca-etichette-e-certificazioni-per-i-prodotti)
 
 [Idee per il ciclo degli involucri applicate ai gas](https://github.com/iGruppi/iGruppi/wiki/Progetto-riduzione-imballaggi)
+
+
+- Ricercare altri software gestionali per GAS e fare recensione
+
+- Ricercare gestionali per amministrazione (anche su github)
+
+- Ricercare gestionali per trasporti (anche su github)
