@@ -1,3 +1,5 @@
+http://www.an.camcom.gov.it/sites/default/files/GuidaEtichette%20Ecologiche.pdf
+
 Esistono anche i marchi c.d. sociali, dedicati in modo specifico agli
 aspetti etici, rispettati dalle aziende nella fase della produzione; riguardano
 quindi la sicurezza dei lavoratori, le implicazioni sulla salute dell’uomo,
