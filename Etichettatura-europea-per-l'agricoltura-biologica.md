@@ -1,3 +1,5 @@
+https://madreterra.wordpress.com/2012/01/13/lecologia-in-un-marchio-leggere-le-etichette-e-riconoscere-i-prodotti-eco-friendly/
+
 La sostenibilità interessa e coinvolge anche il campo dell’alimentazione e della produzione agricola. Obiettivo dell’agricoltura biologica è quello di usare metodi per le coltivazioni che abbiano un impatto ambientale
 minore possibile e che deve essere tenuto sotto controllo se
 si vuole evitare il rapido depauperamento delle risorse esistenti; per
