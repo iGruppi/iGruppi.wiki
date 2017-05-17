@@ -42,3 +42,36 @@ Ecuador, Colombia, Cuba, Guatemala, Nicaragua, Messico, Repubblica
 Domenicana, Costa Rica, Ghana, Tanzania, Congo, Pakistan,
 India, Sumatra, Thailandia, Sri Lanka.
 Certificazione di responsabilita’ sociale SA
+
+Certificazione di responsabilita’ sociale SA 8000
+L’impegno etico e sociale di un’impresa può essere certificato dallo
+standard internazionale SA8000, che si fonda su otto requisiti sociali
+collegati ai fondamentali diritti umani e dei lavoratori. La norma SA
+(Social Accountability) 8000, che nasce nel 1997 dal SAI -Social Accountability
+International (Istituto statunitense fondato nel 1969 per
+fornire agli investitori ed ai consumatori strumenti informativi per
+analizzare le performance sociali delle aziende) è volontaria e applicabile
+a qualunque settore merceologico.
+La norma SA8000 è orientata all’incremento della capacità competitiva
+di quelle organizzazioni che forniscono garanzia di eticità della propria
+filiera produttiva e del proprio ciclo produttivo.
+La garanzia dell’eticità delle organizzazioni si esplica nella valutazione
+di conformità ai requisiti SA8000 del sistema di responsabilità sociale
+aziendale, visibile attraverso la certificazione rilasciata da una
+terza parte indipendente con un meccanismo analogo a quello utilizzato
+per i sistemi di gestione per la qualità o di gestione ambientale.
+Una volta ottenuta la certificazione SA8000 le aziende si impegnano
+e garantiscono di:
+- non utilizzare manodopera minorile o lavoro coatto;
+- non utilizzare lavoro obbligato;
+- non usufruire di un contesto di discriminazione razziale o sessuale;
+- garantire la salute e la sicurezza sul luogo di lavoro;
+- garantire la libertà di associazione, il diritto alla
+contrattazione collettiva e la giusta remunerazione;
+- adottare sistemi di gestione adeguati e corretti;
+- rispettare leggi e standard industriali
+applicabili sull’orario di lavoro;
+- garantire un salario adeguato a
+soddisfare i bisogni primari e
+fornire un qualche guadagno
+discrezionale.
