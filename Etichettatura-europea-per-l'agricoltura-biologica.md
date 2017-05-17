@@ -34,3 +34,29 @@ Inoltre tale logo può essere utilizzato su base volontaria
 per i prodotti biologici non preconfezionati
 prodotti nell’UE o su qualunque altro prodotto importato
 da Paesi terzi. 
+
+
+Il vecchio logo rimarrà ancora in circolazione sulle confezioni di alcuni
+prodotti fino a che questi non usciranno dal mercato
+
+
+
+
+La recente regolamentazione chiarisce tra le altre cose l’utilizzo di talune
+espressioni che il consumatore può rinvenire sull’etichettatura
+dei prodotti; si legge infatti che “i termini come biologico, bio, eco, ecc…
+inclusi i termini usati nei marchi o le pratiche usate nell’etichettatura o
+nella pubblicità sospettabili di fuorviare il consumatore o suggerire all’utilizzatore
+che un prodotto o i suoi ingredienti soddisfano i requisiti definiti
+nella Regolamentazione non devono essere utilizzati per i prodotti
+non biologici”. Viene anche specificato che l’etichetta biologica non
+può essere utilizzata per i prodotti che contengono organismi geneticamente
+modificati (OGM).
+I consumatori che acquistano prodotti che si fregiano del logo europeo
+possono essere sicuri che:
+- almeno il 95% degli ingredienti sono prodotti con metodo biologico;
+- il prodotto è conforme al piano ufficiale di ispezione;
+- il prodotto proviene direttamente dal produttore o è preparato in una
+confezione sigillata;
+- il prodotto porta il nome del produttore, l’addetto alla lavorazione o
+il venditore e il nome del codice dell’organismo di ispezione.
