@@ -36,3 +36,9 @@ si utilizza ancora l’etichettatura nazionale (TransFair), che però certifica
 che il prodotto cui è apposta rispetta i requisiti richiesti dall’Organizzazione
 Internazionale di Etichettatura Fairtrade, quindi dal punto
 di vista sociale ed ambientale i prodotti sono di analogo livello. 
+Attualmente alcune delle zone svantaggiate da cui provengono i prodotti
+con marcatura Transfair o Fairtrade sono: Brasile, Honduras, Perù,
+Ecuador, Colombia, Cuba, Guatemala, Nicaragua, Messico, Repubblica
+Domenicana, Costa Rica, Ghana, Tanzania, Congo, Pakistan,
+India, Sumatra, Thailandia, Sri Lanka.
+Certificazione di responsabilita’ sociale SA
