@@ -47,3 +47,7 @@ Vendite via web. Per la prima volta viene inoltre regolata la vendita di aliment
 Quali prodotti sono esentati. L'obbligo di etichettatura nutrizionale non è previsto per i prodotti ortofrutticoli freschi e i mono ingrediente non trasformati o solo stagionati; le farine, le acque, aromi, spezie, erbe, dolcificanti, gomme da masticare,
 
 integratori alimentari. Sono altresì esclusi dall’obbligo di etichetta nutrizionale i prodotti preincartati (gli alimenti porzionati dai reparti interni del supermercato, per intenderci) e quelli contenuti in confezioni piccole, con superficie inferiore ai 25 centimetri quadrati.
+
+Collegamenti:
+
+http://www.ilfattoalimentare.it
