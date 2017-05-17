@@ -41,7 +41,8 @@ con marcatura Transfair o Fairtrade sono: Brasile, Honduras, Perù,
 Ecuador, Colombia, Cuba, Guatemala, Nicaragua, Messico, Repubblica
 Domenicana, Costa Rica, Ghana, Tanzania, Congo, Pakistan,
 India, Sumatra, Thailandia, Sri Lanka.
-Certificazione di responsabilita’ sociale SA
+
+## Certificazione di responsabilita’ sociale SA
 
 Certificazione di responsabilita’ sociale SA 8000
 L’impegno etico e sociale di un’impresa può essere certificato dallo
