@@ -49,3 +49,5 @@ La differenza sostanziale tra i due rami di sviluppo sta nella possibilità di i
 [Marchi e certificazioni sociali](https://github.com/iGruppi/iGruppi/wiki/Marchi-e-certificazioni-sociali)
 
 [Ricerca etichette e certificazioni per i prodotti](https://github.com/iGruppi/iGruppi/wiki/Ricerca-etichette-e-certificazioni-per-i-prodotti)
+
+[Idee per il ciclo degli involucri applicate ai gas]
