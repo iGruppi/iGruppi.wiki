@@ -43,6 +43,9 @@ La differenza sostanziale tra i due rami di sviluppo sta nella possibilità di i
 ## Ricerche
 
 [Imballaggi](https://github.com/iGruppi/iGruppi/wiki/Elementi-utili-per-capire-un-produttore-per-gli-imballaggi)
+
 [Etichettatura biologica](https://github.com/iGruppi/iGruppi/wiki/Etichettatura-europea-per-l'agricoltura-biologica)
+
 [Marchi e certificazioni sociali](https://github.com/iGruppi/iGruppi/wiki/Marchi-e-certificazioni-sociali)
+
 [Ricerca etichette e certificazioni per i prodotti](https://github.com/iGruppi/iGruppi/wiki/Ricerca-etichette-e-certificazioni-per-i-prodotti)
