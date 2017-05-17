@@ -96,3 +96,5 @@ Collegamenti:
 
 http://www.ilfattoalimentare.it
 http://www.an.camcom.gov.it/sites/default/files/GuidaEtichette%20Ecologiche.pdf
+http://eur-lex.europa.eu
+http://www.repubblica.it/cronaca/2014/12/11/news/chiara_semplice_e_leggibile_ecco_la_nuova_etichetta_europea_dei_cibi-102649630/
